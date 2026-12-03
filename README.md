@@ -1,6 +1,24 @@
+# 621dev 기술 블로그
+
+인프라 운영, 장애 분석, 자동화 프로젝트를 정리하는 Jekyll 블로그 저장소입니다.
+
+## 주요 프로젝트
+
+| 프로젝트 | 다루는 문제 |
+| --- | --- |
+| [kdump-analyzer](https://github.com/621dev/kdump-analyzer) | Linux·Windows 덤프에서 장애 유형과 근거를 추출해 리포트 생성 |
+| [llm-harness](https://github.com/621dev/llm-harness) | 여러 LLM의 실행 방식과 결과를 비교하고 비용과 실행 이력을 기록 |
+| [ops-scripts](https://github.com/621dev/ops-scripts) | Nginx·Spring Boot·Redis·MySQL의 상태를 한곳에서 점검 |
+
+[블로그 주소](https://621dev.github.io) · [GitHub 프로필](https://github.com/621dev)
+
+## 기반 테마
+
+이 블로그는 Chirpy를 사용합니다. 아래는 테마의 소개와 출처입니다.
+
 <div align="center">
 
-  # Chirpy Jekyll Theme
+  ### Chirpy Jekyll Theme
 
   A minimal, responsive, and feature-rich Jekyll theme for technical writing.
 
